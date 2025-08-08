@@ -63,13 +63,13 @@ With **only 3 lives per run**, every move counts!
 ## 📷 Screenshots  
 
 ### Main Menu
-![Main Menu](screenShots/menu.png)
+![Main Menu](ScreenShots/menu.png)
 
 ### Level  Gameplay
-![Level ](screenShots/level.png)
+![Level ](ScreenShots/level.png)
 
 ### Select Level Menu
-![Select Level Menu](screenShots/level_menu.png)
+![Select Level Menu](ScreenShots/level_menu.png)
 
 
 ---
