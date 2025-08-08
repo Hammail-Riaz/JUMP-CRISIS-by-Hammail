@@ -1,0 +1,11 @@
+( IMPORTANT GAME WARNING )
+
+This game's files are required for it to run properly.
+
+- Do NOT delete, move, or rename any files in the game folder.
+- Do NOT change or remove the 'assets' folder, images, or sounds.
+- Do NOT edit the game's Python files unless you know exactly what you're doing.
+- Any modification may cause the game to stop working or corrupt save data.
+
+If you encounter issues, Redownload the game from GitHub.
+
